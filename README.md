@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Caroline 👋
 
-<!--
-**carolineayumi44-dotcom/carolineayumi44-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Video & Image Creator | Product Commercials & Ads | Graphic Design**
 
-Here are some ideas to get you started:
+I create AI-generated videos, product commercials, UGC-style ads, and graphic design for brands, and I build small automation tools that speed up video editing with Python and FFmpeg.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Brazil · Available for freelance work on [Upwork](https://www.upwork.com/freelancers/~01801a68f2fde1d48d)
+
+---
+
+## 🎬 What I do
+
+- **AI video production:** hyperrealistic product commercials, UGC / vlog-style ads, short-form content for Reels, TikTok and Shorts
+- **AI image creation:** product images, banners, and ad creatives for e-commerce and social media
+- **Graphic design:** brand visuals and promotional materials
+- **Video automation:** scripts that cut, sync, and format videos automatically
+
+## 🛠️ Tools
+
+**AI video:** `Kling` · `Veo` · `Sora` · `Higgsfield` · `Seedance`
+
+**Editing:** `Adobe After Effects` · `Adobe Premiere Pro` `Photoshop`
+
+**Automation:** `Python` · `FFmpeg`
+
+## 🎥 Showreel
+
+▶️ **[Hyperrealistic AI Commercial Video](https://www.youtube.com/watch?v=VSLcB8mhwz4)**: a showcase of AI-generated commercial work
+
+## 📂 Projects
+
+| Project | Description |
+|---|---|
+| [ai-video-automation](https://github.com/carolineayumi44-dotcom/ai-video-automation) | Python + FFmpeg scripts for automated editing: beat-synced cuts, silence removal (jump-cuts), and 9:16 / 16:9 formatting |
+
+## 📫 Let's work together
+
+Reach me on **[Upwork](https://www.upwork.com/freelancers/~01801a68f2fde1d48d)**
